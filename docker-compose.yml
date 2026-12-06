@@ -1,0 +1,28 @@
+
+services:
+  hadoop:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: hadoop-single-node
+
+    hostname: hadoop-master
+
+    restart: unless-stopped
+
+    mem_limit: 3g
+    cpus: 2.0
+
+    ports:
+      - "9870:9870"
+      - "9864:9864"
+      - "8088:8088"
+      - "8042:8042"
+      - "9000:9000"
+
+    volumes:
+      - hadoop_data:/data
+
+volumes:
+  hadoop_data:
