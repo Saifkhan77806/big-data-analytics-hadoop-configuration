@@ -863,3 +863,7 @@ Reset checklist
 **Practical conclusion:** Apache Pig is used to process large datasets stored in HDFS through a high-level language called Pig Latin. Pig converts Pig Latin statements into execution jobs that Hadoop can run.
 
 You can use this guide as your complete lab reference, including commands, explanations and expected outputs.
+
+
+tableau practical:- 
+https://chatgpt.com/share/6b159d9b-d148-83ee-b393-9f7cb280ad23
